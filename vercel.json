@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "api/timer.py": { "includeFiles": "api/**", "maxDuration": 10 }
+  },
+  "rewrites": [
+    { "source": "/timer.gif", "destination": "/api/timer" },
+    { "source": "/", "destination": "/api/timer" }
+  ]
+}
