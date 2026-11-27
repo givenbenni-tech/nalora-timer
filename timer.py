@@ -1,4 +1,4 @@
-api/"""Vercel serverless function: returns a fresh flip-down countdown GIF on every request.
+"""Vercel serverless function: returns a fresh flip-down countdown GIF on every request.
 
 URL: https://<your-project>.vercel.app/timer.gif
 Optional: ?end=2026-11-30T00:00:00-05:00  (any ISO date-time with a time zone)
