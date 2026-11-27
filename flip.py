@@ -1,4 +1,4 @@
-"""Nalora V5 split-flap countdown GIF renderer (fast version for a web server).
+api/"""Nalora V5 split-flap countdown GIF renderer (fast version for a web server).
 
 Draws 4 tiles (108 x 120 at 1x, drawn @2x), 24 px gaps, 8 px radius,
 dark green tiles, cream Anton digits and an olive split line, with a
